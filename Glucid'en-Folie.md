@@ -1,31 +1,31 @@
-# Projet "Glucid'en Folie"
+<p align =center> Projet "Glucid'en Folie"</p>
 
 Le projet **"Glucid'en Folie"** permet de trouver des recettes de patisserie spécifiques avec des indices glycémique faible, sans lactose, sans gluten ou riches en protéines.
 
 L'application s'adresse à toutes personnes souhaitant prendre soin de son alimentation, y compris les diabétiques, les personnes intolérantes à certains aliments, et les sportifs.
 
 ## Principales fonctionnalités
+- Créer le contenu des recettes
 - Recherche : nom, ingrédients
 - Filtrage: glucides, calories, lactose, végan
+- Catégories
 - Création de profil
 - Créer un compte
 - S'authentifier
 - Modifier son mot de passe
 - Mot de passe oublié 
-- Ajouter ses recettes
-- Supprimer ses recettes
-- Modifier ses recettes
 - Ajouter des recettes en favoris
 - Supprimer des recettes en favoris
 - Retrouver ses favoris
 - Noter les recettes
 - Commenter les recettes
+- Notifications
 
 ## Acteurs du projet
 - Administrateurs -> Créateur du contenu principal
 - Visiteur -> utilisateur non enregistré : un futur utilisateur qui n'a pas encore créer de compte
 - Anonyme -> utilisateur enregistré : un utilisateur qui a créer son compte mais qui n'est pas authentifier
-- Membre -> enregistré : un utilisateur qui est authentifié et qui partage ses spots
+- Membre -> enregistré : un utilisateur qui est authentifié, qui peut ajouter ou supprimer des favoris, noter et commenter les recettes.
 
 ## Divers 
 
@@ -37,8 +37,49 @@ L'application s'adresse à toutes personnes souhaitant prendre soin de son alime
 
 <img width="522" alt="Capture d’écran 2024-06-25 à 00 00 03" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/cdd1409d-6ea3-4d53-923b-3e98758e41fd">
 
-### 2) Benchmark, SWOT, MOSCOW
-### 3) Gestion de projet
+### 2) MOSCOW
+Le modèle MOSCOW (Must, Should, Could, Won't) est une méthode de priorisation qui aide à décider quelles fonctionnalités sont essentielles et lesquelles peuvent être mises de côté.
+
+#### Must Have --> Indispensable
+Ces fonctionnalités sont essentielles pour l'application.
+
+* Création de contenu : Permet à tout le monde d'avoir accès aux recettes.
+* Recherche : Permet à tout le monde de trouver rapidement des recettes.
+* Filtrage : Facilite la recherche de recettes adaptées aux besoins diététiques.
+* Créer un compte : Permet aux visiteurs de s'inscrire et d'accéder aux fonctionnalités personnalisées.
+* S'authentifier : Permet aux membres et anonymes de se connecter et d'accéder à leur compte.
+* Modifier son mot de passe : Augmente la sécurité et la gestion des comptes membres.
+* Ajouter des recettes en favoris : Permet aux membres de sauvegarder leurs recettes préférées.
+* Supprimer des recettes en favoris : Permet aux membres de gérer leurs recettes sauvegardées.
+* Retrouver ses favoris : Permet aux membres de retrouver leurs recettes préférées.
+
+#### Should Have --> Important
+Ces fonctionnalités sont importantes, mais l'application peut fonctionner sans elles dans une première version.
+
+* Mot de passe oublié : Facilite la récupération de l'accès au compte.
+* Catégories : Permet de trier les recettes par type.
+* Création de profil : Permet aux membres et anonymes de gérer leurs informations personnelles.
+
+#### Could Have --> Optionnel
+Ces fonctionnalités sont souhaitables mais ne sont pas essentielles. Elles peuvent être mises en œuvre si le temps et les ressources le permettent.
+
+* Noter les recettes : Permet aux membres de donner leur avis sur les recettes et aide à la recherche de recettes populaires.
+* Commenter les recettes : Permet aux membres de donner des retours et de partager des conseils sur les recettes.
+
+#### Won't Have --> Non inclus dans cette version
+Ces fonctionnalités ne seront pas incluses dans cette version mais seront considérées pour une v2.
+
+* Notifications : Informe les membres des nouvelles recettes, des commentaires ou des activités liées à leurs favoris.
+
+### 3) Gestion de projet : Kanban
+
+J'ai choisi de travailler en agilité car cela me permet de m'adapter aux changements et d'améliorer continuellement mon application, tout en priorisant efficacement mes tâches. Cette méthode me donne la flexibilité nécessaire pour répondre rapidement aux nouvelles exigences et optimiser mon travail.
+
+La méthode Kanban permet de limiter le travail en cours, ce qui améliore la gestion des tâches. Elle est parfaitement adaptée pour moi, travaillant seule, grâce à sa simplicité et sa flexibilité. Cela me permet de réorganiser facilement les priorités en fonction des besoins ou des objectifs changeants, rendant mon flux de travail plus efficace.
+
+J'utilise 2 tableaux Kanban numérique (spécificités et tâches de développeurs) pour représenter les différentes étapes de mon processus de travail, avec des cartes représentant les tâches à réaliser.
+Pour éviter la surcharge et garantir un flux de travail fluide, je définis des limites pour le nombre de tâches qui peuvent être en cours à chaque étape. Cette approche me permet de mieux gérer mes tâches et d'assurer une progression constante de mon travail.
+
 ### 4) A partir du moment où des fonctionnalités sont détaillées on peut faire le maquettage, charte graphique( couleurs, iconographie, polices)
 
 
