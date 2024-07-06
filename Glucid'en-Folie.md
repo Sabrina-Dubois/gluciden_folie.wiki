@@ -112,6 +112,9 @@ Pour éviter la surcharge et garantir un flux de travail fluide, je définis des
 **MAQUETTE**
 
 * Maquette Desktop
+<img width="706" alt="Capture d’écran 2024-07-07 à 01 30 52" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/1eaaf16c-0e0a-4a44-af07-0696e792f852">
+
+
 
 * Maquette Mobile
 
