@@ -101,7 +101,7 @@ Pour éviter la surcharge et garantir un flux de travail fluide, je définis des
 **CHARTE GRAPHIQUE**
 
 * Typographie
-* Couleurs
+* Couleurs : #5D827F, #F29EB0, #D3BEB1, #F5EDE8
 * Logo
 
 **MAQUETTE**
