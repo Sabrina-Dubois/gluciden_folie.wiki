@@ -100,7 +100,7 @@ Pour éviter la surcharge et garantir un flux de travail fluide, je définis des
 
 **CHARTE GRAPHIQUE**
 
-* Typographie
+* Typographie : Julius sans one, Laila
 
 * Couleurs : #5D827F, #F29EB0, #D3BEB1, #F5EDE8
 
