@@ -101,8 +101,13 @@ Pour éviter la surcharge et garantir un flux de travail fluide, je définis des
 **CHARTE GRAPHIQUE**
 
 * Typographie
+
 * Couleurs : #5D827F, #F29EB0, #D3BEB1, #F5EDE8
+
 * Logo
+
+![logo GEF](https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/31fc3074-3b82-420a-9da8-86ed55e9c7ae)
+
 
 **MAQUETTE**
 
