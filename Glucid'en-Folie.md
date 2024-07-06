@@ -80,7 +80,36 @@ La méthode Kanban permet de limiter le travail en cours, ce qui améliore la ge
 J'utilise 2 tableaux Kanban numérique (spécificités et tâches de développeurs) pour représenter les différentes étapes de mon processus de travail, avec des cartes représentant les tâches à réaliser.
 Pour éviter la surcharge et garantir un flux de travail fluide, je définis des limites pour le nombre de tâches qui peuvent être en cours à chaque étape. Cette approche me permet de mieux gérer mes tâches et d'assurer une progression constante de mon travail.
 
-### 4) A partir du moment où des fonctionnalités sont détaillées on peut faire le maquettage, charte graphique( couleurs, iconographie, polices)
+### 4) Conception
+**ZONING**
+* Zoning Desktop
+
+<img width="425" alt="Capture d’écran 2024-07-06 à 22 53 13" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/3b838741-a476-45f1-bd00-b6167295ac1d">
+
+
+* Zoning Mobile
+<img width="402" alt="Capture d’écran 2024-07-06 à 22 48 24" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/53908599-19a7-423a-a73a-b2be05848439">
+
+**WIREFRAME**
+
+* Wireframe Desktop
+<img width="761" alt="Capture d’écran 2024-07-06 à 22 37 34" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/dfac77c0-fe32-4dc7-98af-962be85ef934">
+
+* Wireframe Mobile
+<img width="423" alt="Capture d’écran 2024-07-06 à 22 37 21" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/f8f82717-b541-44a5-bdd0-5162438f0193">
+
+**CHARTE GRAPHIQUE**
+
+* Typographie
+* Couleurs
+* Logo
+
+**MAQUETTE**
+
+* Maquette Desktop
+
+* Maquette Mobile
+
 
 
 
