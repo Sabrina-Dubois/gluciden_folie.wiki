@@ -117,8 +117,6 @@ Pour éviter la surcharge et garantir un flux de travail fluide, je définis des
 
 
 * Maquette Mobile
-
-
-
+<img width="288" alt="Capture d’écran 2024-07-07 à 02 29 11" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/6b8055a1-1c10-4f09-beda-ade4a7acfd1f">
 
 
