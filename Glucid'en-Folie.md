@@ -1,4 +1,4 @@
-# [Accueil](Accueil)
+# [Home](Home)
 
 ## Fonctionnalités
 - [Page 1.1](Page-1.1)
