@@ -3,7 +3,7 @@
 * Zoning Desktop
 Capture d’écran 2024-07-06 à 22 53 13
 * Zoning Mobile
-Capture d’écran 2024-07-06 à 22 48 24
+<img width="402" alt="Capture d’écran 2024-07-06 à 22 48 24" src="https://github.com/Sabrina-Dubois/gluciden_folie/assets/153926122/53908599-19a7-423a-a73a-b2be05848439">
 
 ### 2. WIREFRAME
 
