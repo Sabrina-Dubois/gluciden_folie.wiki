@@ -5,7 +5,7 @@ Capture d’écran 2024-07-06 à 22 53 13
 * Zoning Mobile
 Capture d’écran 2024-07-06 à 22 48 24
 
-## 2. WIREFRAME
+### 2. WIREFRAME
 
 * Wireframe Desktop
 Capture d’écran 2024-07-06 à 22 37 34
@@ -20,7 +20,7 @@ Capture d’écran 2024-07-06 à 22 37 21
 
 logo GEF
 
-4. MAQUETTE
+### 4. MAQUETTE
 
 * Maquette Desktop
 Capture d’écran 2024-07-07 à 01 30 52
