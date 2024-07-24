@@ -1,20 +1,18 @@
-### Conception
-
-1. ZONING
+### 1. ZONING
 
 * Zoning Desktop
 Capture d’écran 2024-07-06 à 22 53 13
 * Zoning Mobile
 Capture d’écran 2024-07-06 à 22 48 24
 
-2. WIREFRAME
+## 2. WIREFRAME
 
 * Wireframe Desktop
 Capture d’écran 2024-07-06 à 22 37 34
 * Wireframe Mobile
 Capture d’écran 2024-07-06 à 22 37 21
 
-3. CHARTE GRAPHIQUE
+### 3. CHARTE GRAPHIQUE
 
 * Typographie : Julius sans one, Laila
 * Couleurs : #5D827F, #F29EB0, #D3BEB1, #F5EDE8
