@@ -1,6 +1,9 @@
 # **CONCEPTION DE LA BDD**
 
-### 1) MCD : Modèle Conceptuel de Données
+### 1) Dictionnaire de données
+Un dictionnaire des données est une liste structurée qui décrit les caractéristiques de chaque élément de données d'un système, comme son nom, type, format et définition.
+
+### 2) MCD : Modèle Conceptuel de Données
 
 Niveau conceptuel, le MCD un diagramme est souvent représenté par une relation entité-association (ERD pour Entity-Relationship Diagram): il est compréhensible par les humains.
 Il permet de visualiser les: 
@@ -9,14 +12,15 @@ Il permet de visualiser les:
 - _**ASSOCIATIONS**_ : liens entre les entités
 - _**IDENTIFIANT**_ : attribut unique sans doublon
 - _**CARDINALITÉS**_ : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
-### 2) MLD : Modèle Logique de Données
+
+### 3) MLD : Modèle Logique de Données
 Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
 - _**TABLE**_ <- entité du MCD 
 - _**COLONNE**_ <- attribut des entités
 - _**CLÉS PRIMAIRE**_ <- Identifiant unique
 - _**CLÉS ÉTRANGÈRE**_ <- clés primaire d'autres tables pour établir des relations
 
-### 3) MPD : Modèle Physique de Données
+### 4) MPD : Modèle Physique de Données
 Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
 - _**TYPES DE DONNÉES**_ : Types spécifiques pour les colonnes -> VARCHAR, INT
 - _**INDEX**_ : Structures de données pour accélérer les requêtes
