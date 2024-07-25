@@ -1,7 +1,15 @@
-# **CONCEPTION DE LA BDD**
+# **CONCEPTION ET MODÉLISATION DE LA BDD**
 
 ### 1) Dictionnaire de données
 Un dictionnaire des données est une liste structurée qui décrit les caractéristiques de chaque élément de données d'un système, comme son nom, type, format et définition.
+
+#### Entité : recipe
+| Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
+|:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
+| **Nom**       | Texte   | 200                | Oui         | Carrot cake                 |
+| Image         | Texte   | 41                 | Oui         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
+
+
 
 ### 2) MCD : Modèle Conceptuel de Données
 
@@ -13,12 +21,16 @@ Il permet de visualiser les:
 - _**IDENTIFIANT**_ : attribut unique sans doublon
 - _**CARDINALITÉS**_ : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
 
+<img width="180" alt="MCD-recettes" src="https://github.com/user-attachments/assets/1d36db02-77f8-449a-915e-30c7e79497ed">
+
 ### 3) MLD : Modèle Logique de Données
 Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
 - _**TABLE**_ <- entité du MCD 
 - _**COLONNE**_ <- attribut des entités
 - _**CLÉS PRIMAIRE**_ <- Identifiant unique
 - _**CLÉS ÉTRANGÈRE**_ <- clés primaire d'autres tables pour établir des relations
+
+<img width="189" alt="MLD-recettes" src="https://github.com/user-attachments/assets/ac6ba7c3-d358-41cc-b652-64d651a8ca55">
 
 ### 4) MPD : Modèle Physique de Données
 Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
