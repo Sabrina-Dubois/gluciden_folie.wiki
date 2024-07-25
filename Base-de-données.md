@@ -27,7 +27,7 @@ Le MPD est la représentation du modèle logique en termes physiques c'est à di
 
 ### 1) DDL : Data Definition Language -> Langage de définition de données
 Il permet de définir la structure ou le schéma de la base de données: 
-- `CREATE` : Les instructions CREATE sont utilisées pour définir le schéma de structure de la base de données :
+- `CREATE` : Les instructions `CREATE` sont utilisées pour définir le schéma de structure de la base de données :
 - `DROP` : suppresion des tables et des bases de données du SGBDR
 - `ALTER`: modification de la structure de la base de données
 - `TRUNCATE` : suppression de  toutes les lignes de la table et de libérer l'espace contenant la table
