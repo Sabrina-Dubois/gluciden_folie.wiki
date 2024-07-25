@@ -1,6 +1,5 @@
 # **CONCEPTION DE LA BDD**
 
-\_trait de soulignement\_
 ### 1) MCD : Modèle Conceptuel de Données
 
 Niveau conceptuel, le MCD un diagramme est souvent représenté par une relation entité-association (ERD pour Entity-Relationship Diagram): il est compréhensible par les humains.
