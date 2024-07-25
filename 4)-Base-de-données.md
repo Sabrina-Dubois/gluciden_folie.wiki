@@ -21,7 +21,8 @@ Il permet de visualiser les:
 - _**IDENTIFIANT**_ : attribut unique sans doublon
 - _**CARDINALITÉS**_ : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
 
-<img width="180" alt="MCD-recettes" src="https://github.com/user-attachments/assets/1d36db02-77f8-449a-915e-30c7e79497ed">
+<img width="190" alt="MCD-recettes" src="https://github.com/user-attachments/assets/ba534002-65cc-4781-9e70-40154f0076c8">
+
 
 ### 3) MLD : Modèle Logique de Données
 Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
@@ -30,7 +31,9 @@ Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un s
 - _**CLÉS PRIMAIRE**_ <- Identifiant unique
 - _**CLÉS ÉTRANGÈRE**_ <- clés primaire d'autres tables pour établir des relations
 
-<img width="189" alt="MLD-recettes" src="https://github.com/user-attachments/assets/ac6ba7c3-d358-41cc-b652-64d651a8ca55">
+<img width="173" alt="MLD-recipes" src="https://github.com/user-attachments/assets/7fba902e-b67a-4397-8c35-e97fe9c26ee2">
+
+
 
 ### 4) MPD : Modèle Physique de Données
 Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
@@ -38,6 +41,14 @@ Le MPD est la représentation du modèle logique en termes physiques c'est à di
 - _**INDEX**_ : Structures de données pour accélérer les requêtes
 - _**CONTRAINTES**_ : Règles pour garantir l'intégrité des données -> : NOT NULL, UNIQUE
 - _**PARTIONNEMENT**_ : Division des tables pour optimiser les performances
+```SQL
+CREATE TABLE t_recipes(
+	recipe_name VARCHAR(200),
+	recipe_picture VARCHAR(41),
+	CONSTRAINT t_recipes_pkey PRIMARY KEY(recipe_name, 
+           recipe_picture )
+)
+```
 
 # **BDD**
 
