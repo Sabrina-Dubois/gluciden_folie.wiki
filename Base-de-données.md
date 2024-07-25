@@ -1,0 +1,54 @@
+# **CONCEPTION DE LA BDD**
+
+### 1) MCD : Modèle Conceptuel de Données
+
+Niveau conceptuel, le MCD un diagramme est souvent représenté par une relation entité-association (ERD pour Entity-Relationship Diagram): il est compréhensible par les humains.
+Il permet de visualiser les: 
+- ENTITÉS : objets ou concept de l'application
+- ATTRIBUTS : propriétés des entités
+- ASSOCIATIONS : liens entre les entités
+- IDENTIFIANT : attribut unique sans doublon
+- CARDINALITÉS : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
+### 2) MLD : Modèle Logique de Données
+Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
+- TABLE <- entité du MCD 
+- COLONNE <- attribut des entités
+- CLÉS PRIMAIRE <- Identifiant unique
+- CLÉS ÉTRANGÈRE <- clés primaire d'autres tables pour établir des relations
+
+### 3) MPD : Modèle Physique de Données
+Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
+- TYPES DE DONNÉES : Types spécifiques pour les colonnes -> VARCHAR, INT
+- INDEX : Structures de données pour accélérer les requêtes
+- CONTRAINTES : Règles pour garantir l'intégrité des données -> : NOT NULL, UNIQUE
+- PARTIONNEMENT : Division des tables pour optimiser les performances
+
+# **BDD**
+
+### 1) DDL : Data Definition Language -> Langage de définition de données
+Il permet de définir la structure ou le schéma de la base de données: 
+- CREATE : Les instructions CREATE sont utilisées pour définir le schéma de structure de la base de données :
+- DROP : suppresion des tables et des bases de données du SGBDR
+- ALTER : modification de la structure de la base de données
+- TRUNCATE : suppression de  toutes les lignes de la table et de libérer l'espace contenant la table
+
+### 2) DML : Data Manipulation Language -> Langage de manipulation de données
+Il permet de modifier l'instance de base de données en insérant, modifiant et supprimant ses données. Il est chargé d’effectuer tous types de modifications de données dans une base de données:
+- INSERT : instruction qui est une requête SQL ->  insertion des données dans la ligne d'un tableau
+- UPDATE : modifier la valeur d'une colonne du tableau
+- DELETE : suppression d' une ou plusieurs lignes d'un tableau
+
+### 3) DCL : Data Control Language -> Langage de contrôle de données
+Il est utile pour accorder des « droits et autorisations »: 
+- GRAND SELECT : donne aux utilisateurs des privilèges d'accès à une base de données.
+- REVOKE : sauvegarde les autorisations de l'utilisateur
+
+### 4) TCL : Transaction Control Language -> Langage de contrôle des transactions 
+Le langage de contrôle des transactions ou les commandes TCL traitent la transaction au sein de la base de données.
+- COMMIT : enregistre toutes les transactions dans la base de données
+- ROLLBACK : annule les transactions qui n'ont pas déjà été enregistrées dans la base de données
+- SAVEPOINT : aide à définir un point de sauvegarde dans une transaction
+
+### 5) DQL : Data Query Language -> Langage de requête de données
+Il est utilisé pour récupérer les données de la base de données. Il n'utilise qu'une seule commande :
+- SELECT : sélectionne l'attribut en fonction de la condition décrite par la clause WHERE.
