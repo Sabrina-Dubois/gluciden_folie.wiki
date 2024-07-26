@@ -8,7 +8,7 @@
  Logique métier
  Communication BDD
 
-Entities :
+1) Entities
 
 Rôle : Représentent les objets de la base de données sous forme de classes Java.
 Exemple : Une classe User avec des attributs comme id, name, et email.
