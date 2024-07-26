@@ -59,12 +59,28 @@ Il permet de définir la structure ou le schéma de la base de données:
 - `ALTER`: modification de la structure de la base de données
 - `TRUNCATE` : suppression de  toutes les lignes de la table et de libérer l'espace contenant la table
 
+```SQL
+DROP TABLE IF EXISTS t_recipes;
+
+CREATE TABLE t_recipes(
+	id_recipe INT GENERATED ALWAYS AS IDENTITY,
+	recipe_name VARCHAR(200),
+	recipe_picture VARCHAR(41),
+	CONSTRAINT t_id_recipes_pkey PRIMARY KEY(id_recipe), 
+	CONSTRAINT t_recipes_ukey UNIQUE(recipe_name, recipe_picture)
+);
+```
+
 ### 2) DML : Data Manipulation Language -> Langage de manipulation de données
 Il permet de modifier l'instance de base de données en insérant, modifiant et supprimant ses données. Il est chargé d’effectuer tous types de modifications de données dans une base de données:
 - `INSERT` : instruction qui est une requête SQL ->  insertion des données dans la ligne d'un tableau
 - `UPDATE` : modifier la valeur d'une colonne du tableau
 - `DELETE` : suppression d' une ou plusieurs lignes d'un tableau
 
+```SQL 
+INSERT INTO t_recipes (recipe_name, recipe_picture)
+	VALUES ('Carrot cake',null);
+````
 ### 3) DCL : Data Control Language -> Langage de contrôle de données
 Il est utile pour accorder des « droits et autorisations »: 
 - `GRAND SELECT` : donne aux utilisateurs des privilèges d'accès à une base de données.
