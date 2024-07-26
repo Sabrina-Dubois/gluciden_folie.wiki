@@ -8,10 +8,16 @@
  Logique métier
  Communication BDD
 
-1) Entities
+# **IMPLEMENTATION DU BACKEND**
 
-Rôle : Représentent les objets de la base de données sous forme de classes Java.
-Exemple : Une classe User avec des attributs comme id, name, et email.
+### 1) Entity
+Elle Représente les objets de la base de données sous forme de classes Java.
+
+### 1) Repository 
+### 1) Entity
+### 1) Entity
+### 1) Entity
+### 1) Entity
 Repository :
 
 Rôle : Interface pour interagir avec la base de données, permettant les opérations CRUD (Create, Read, Update, Delete).
