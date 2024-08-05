@@ -21,8 +21,7 @@ Il permet de visualiser les:
 - _**IDENTIFIANT**_ : attribut unique sans doublon
 - _**CARDINALITÉS**_ : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
 
-<img width="190" alt="MCD-recettes" src="https://github.com/user-attachments/assets/ba534002-65cc-4781-9e70-40154f0076c8">
-
+<img width="152" alt="MCD-recipes1" src="https://github.com/user-attachments/assets/950da8e2-e9b1-489d-be35-775d3f0c1cf1">
 
 ### 3) MLD : Modèle Logique de Données
 Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
@@ -31,9 +30,7 @@ Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un s
 - _**CLÉS PRIMAIRE**_ <- Identifiant unique
 - _**CLÉS ÉTRANGÈRE**_ <- clés primaire d'autres tables pour établir des relations
 
-<img width="173" alt="MLD-recipes" src="https://github.com/user-attachments/assets/7fba902e-b67a-4397-8c35-e97fe9c26ee2">
-
-
+<img width="158" alt="MLD-recipes1" src="https://github.com/user-attachments/assets/907ff278-eb28-4b66-a966-d6e3e76a0d49">
 
 ### 4) MPD : Modèle Physique de Données
 Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
@@ -45,8 +42,7 @@ Le MPD est la représentation du modèle logique en termes physiques c'est à di
 CREATE TABLE t_recipes(
 	recipe_name VARCHAR(200),
 	recipe_picture VARCHAR(41),
-	CONSTRAINT t_recipes_pkey PRIMARY KEY(recipe_name, 
-           recipe_picture )
+	CONSTRAINT t_recipes_pkey PRIMARY KEY(recipe_name)
 )
 ```
 
@@ -64,10 +60,10 @@ DROP TABLE IF EXISTS t_recipes;
 
 CREATE TABLE t_recipes(
 	id_recipe INT GENERATED ALWAYS AS IDENTITY,
-	recipe_name VARCHAR(200),
-	recipe_picture VARCHAR(41),
+	recipe_name VARCHAR(200)NOT NULL,
+	recipe_picture VARCHAR(41) NOT NULL,
 	CONSTRAINT t_id_recipes_pkey PRIMARY KEY(id_recipe), 
-	CONSTRAINT t_recipes_ukey UNIQUE(recipe_name, recipe_picture)
+	CONSTRAINT t_recipes_ukey UNIQUE(recipe_name)
 );
 ```
 
