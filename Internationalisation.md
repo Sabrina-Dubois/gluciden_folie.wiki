@@ -1,1 +1,0 @@
-npm install vue-i18n@10
