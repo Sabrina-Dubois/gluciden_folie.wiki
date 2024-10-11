@@ -10,6 +10,11 @@ Un dictionnaire des données est une liste structurée qui décrit les caractér
 | Image         | Texte   | 41                 | Oui         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
 
 
+#### Entité : catégory
+| Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
+|:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
+| **Nom**       | Texte   | 200                | Oui         | Carrot cake                 |
+
 
 ### 2) MCD : Modèle Conceptuel de Données
 
