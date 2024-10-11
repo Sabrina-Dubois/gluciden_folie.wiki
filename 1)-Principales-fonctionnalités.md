@@ -4,9 +4,11 @@ L'application s'adresse à toutes personnes souhaitant prendre soin de son alime
 
 ## Principales fonctionnalités
 - Créer le contenu des recettes
+- Modifier une recette
+- Supprimer une recette
+- Créer des catégories
 - Recherche : nom, ingrédients
 - Filtrage: glucides, calories, lactose, végan
-- Catégories
 - Création de profil
 - Créer un compte
 - S'authentifier
