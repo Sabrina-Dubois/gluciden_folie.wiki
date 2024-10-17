@@ -10,7 +10,7 @@ Un dictionnaire des données est une liste structurée qui décrit les caractér
 | Image         | Texte   | 41                 | Oui         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
 
 
-#### Entité : catégory
+#### Entité : category
 | Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
 |:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
 | **Nom**       | Texte   | 200                | Oui         | Carrot cake                 |
@@ -51,11 +51,11 @@ CREATE TABLE t_recipes(
 	recipe_picture VARCHAR(41),
 	CONSTRAINT t_recipes_pkey PRIMARY KEY(recipe_name)
 ); 
-Create Table t_categories(
+CREATE TABLE t_categories(
        category_name VARCHAR(200),
        CONSTRAINT t_categories_pkey PRIMARY KEY(category_name)
 );
-Create Table t_recipes_categories(
+CREATE TABLE t_recipes_categories(
        recipe_name VARCHAR(200),
        category_name VARCHAR(200),
        CONSTRAINT t_recipes_categories_pkey PRIMARY KEY(recipe_name,category_name),
