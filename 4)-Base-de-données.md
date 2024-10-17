@@ -40,7 +40,7 @@ Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un s
 
 
 ### 4) MPD : Modèle Physique de Données
-Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
+Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : 
 - _**TYPES DE DONNÉES**_ : Types spécifiques pour les colonnes -> VARCHAR, INT
 - _**INDEX**_ : Structures de données pour accélérer les requêtes
 - _**CONTRAINTES**_ : Règles pour garantir l'intégrité des données -> : NOT NULL, UNIQUE
@@ -50,7 +50,18 @@ CREATE TABLE t_recipes(
 	recipe_name VARCHAR(200),
 	recipe_picture VARCHAR(41),
 	CONSTRAINT t_recipes_pkey PRIMARY KEY(recipe_name)
-)
+); 
+Create Table t_categories(
+       category_name VARCHAR(200),
+       CONSTRAINT t_categories_pkey PRIMARY KEY(category_name)
+);
+Create Table t_recipes_categories(
+       recipe_name VARCHAR(200),
+       category_name VARCHAR(200),
+       CONSTRAINT t_recipes_categories_pkey PRIMARY KEY(recipe_name,category_name),
+       CONSTRAINT fk_recipe_name FOREIGN KEY(recipe_name) REFERENCES t_recipes(recipe_name),
+       CONSTRAINT fk_category_name FOREIGN KEY(category_name) REFERENCES t_categories(category_name),
+);
 ```
 
 # **BDD**
@@ -64,13 +75,30 @@ Il permet de définir la structure ou le schéma de la base de données:
 
 ```SQL
 DROP TABLE IF EXISTS t_recipes;
+DROP TABLE IF EXISTS t_categories;
+DROP TABLE IF EXISTS t_recipes_categories;
+
+CREATE TABLE t_categories(
+   id_category INT GENERATED ALWAYS AS IDENTITY, -- SMALL/BIG
+   category_name VARCHAR(100) NOT NULL,
+   CONSTRAINT t_id_categories_pkey PRIMARY KEY(id_category),
+   CONSTRAINT t_categories_ukey UNIQUE(category_name) 
+);
 
 CREATE TABLE t_recipes(
-	id_recipe INT GENERATED ALWAYS AS IDENTITY,
-	recipe_name VARCHAR(200)NOT NULL,
-	recipe_picture VARCHAR(41) NOT NULL,
-	CONSTRAINT t_id_recipes_pkey PRIMARY KEY(id_recipe), 
+	id_recipe INT GENERATED ALWAYS AS IDENTITY, -- singulier -> réfère à un seul
+	recipe_name VARCHAR(200) NOT NULL,
+	recipe_picture VARCHAR(80) NOT NULL,
+	CONSTRAINT t_id_recipes_pkey PRIMARY KEY(id_recipe), -- pluriel -> représente la collection de tous les id de recipe
 	CONSTRAINT t_recipes_ukey UNIQUE(recipe_name)
+);
+
+CREATE TABLE t_recipes_categories(
+	id_recipe INT,
+    id_category INT,
+    CONSTRAINT t_recipes_categories_pkey PRIMARY KEY(id_recipe, id_category),  -- Clé primaire composite
+    CONSTRAINT t_recipes_fkey FOREIGN KEY(id_recipe) REFERENCES t_recipes(id_recipe),  -- Clé étrangère vers les recettes
+    CONSTRAINT t_categories_fkey FOREIGN KEY(id_category) REFERENCES t_categories(id_category)  -- Clé étrangère vers les catégories
 );
 ```
 
