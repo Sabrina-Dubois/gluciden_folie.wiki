@@ -26,7 +26,8 @@ Il permet de visualiser les:
 - _**IDENTIFIANT**_ : attribut unique sans doublon
 - _**CARDINALITÉS**_ : lien entre une entité et un association qui précise le minimum et le maximum de fois que l'entité peut être concerné par l'association
 
-<img width="152" alt="MCD-recipes1" src="https://github.com/user-attachments/assets/950da8e2-e9b1-489d-be35-775d3f0c1cf1">
+<img width="793" alt="MCD Category" src="https://github.com/user-attachments/assets/73665f65-d2d6-4464-9ef1-85cc91198b13">
+
 
 ### 3) MLD : Modèle Logique de Données
 Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un système de gestion de base de données (SGBD) relationnel. Il conserve la structure conceptuelle tout en ajoutant des détails techniques nécessaires pour l'implémentation:
@@ -35,7 +36,8 @@ Niveau logique, le MLD traduit le MCD en un modèle logique compatible avec un s
 - _**CLÉS PRIMAIRE**_ <- Identifiant unique
 - _**CLÉS ÉTRANGÈRE**_ <- clés primaire d'autres tables pour établir des relations
 
-<img width="158" alt="MLD-recipes1" src="https://github.com/user-attachments/assets/907ff278-eb28-4b66-a966-d6e3e76a0d49">
+<img width="809" alt="MLD category" src="https://github.com/user-attachments/assets/9563d2fb-3955-4363-9bd0-39dc464864d2">
+
 
 ### 4) MPD : Modèle Physique de Données
 Le MPD est la représentation du modèle logique en termes physiques c'est à dire par un logiciel. Il utilise le code compréhensible pour le SGBD tels que : et les optimisations
